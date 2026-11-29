@@ -170,7 +170,7 @@ go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
 
 **Download:** the watcher fetches the `.gz` asset and checks the size and sha256 of the decompressed binary against the pins in its own release before running it.
 
-**Release repo:** when the public repo is created, protect `v*` tags with a tag ruleset, because pushing a tag publishes a release (`.github/workflows/release.yml`).
+**Release:** pushing a `v*` tag starts the [release workflow](.github/workflows/release.yml). Before an approved release, verify the tag ruleset in this repository and confirm that the tag matches `VERSION`.
 
 ## License
 
