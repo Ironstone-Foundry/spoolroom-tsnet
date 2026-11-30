@@ -2,3 +2,6 @@ dist/
 dist-rebuild/
 dist-proof/
 dist-nopeerapi/
+
+# Local task handoffs
+/.ai/
