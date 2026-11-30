@@ -3,7 +3,7 @@
 spoolroom-tsnet uses Tailscale and the open-source Go modules below. Each
 module's license text follows, as found in the module at the pinned version.
 
-## Go standard library and runtime go1.27.3
+## Go standard library and runtime go1.27.4
 
 ```
 Copyright 2009 The Go Authors.
@@ -749,7 +749,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## github.com/klauspost/compress v1.20.0
+## github.com/klauspost/compress v1.20.2
 
 ```
 Copyright (c) 2012 The Go Authors. All rights reserved.

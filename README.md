@@ -152,7 +152,7 @@ it notices the watcher has gone, on every platform.
 
 ## Building
 
-Go is pinned by the `go 1.27.3` line in `go.mod`; CI installs exactly that version. Tailscale is pinned by `go.mod` and `go.sum`, and the manifest records the Go version used.
+CI installs the Go version declared in `go.mod`. Tailscale is pinned by `go.mod` and `go.sum`, and the manifest records the Go version used.
 
 ```
 ./build.sh                       # dist/: six binaries, .gz, SHA256SUMS, manifest.json
