@@ -3,7 +3,7 @@
 spoolroom-tsnet uses Tailscale and the open-source Go modules below. Each
 module's license text follows, as found in the module at the pinned version.
 
-## Go standard library and runtime go1.27.4
+## Go standard library and runtime go1.27.5
 
 ```
 Copyright 2009 The Go Authors.
@@ -1644,7 +1644,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## github.com/tailscale/wireguard-go v0.0.0-20260928213032-417aef361226
+## github.com/tailscale/wireguard-go v0.0.0-20261204003109-5d2f71d36889
 
 ```
 Permission is hereby granted, free of charge, to any person obtaining a copy of
@@ -1932,7 +1932,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## golang.org/x/crypto v0.58.0
+## golang.org/x/crypto v0.60.0
 
 ```
 Copyright 2009 The Go Authors.
@@ -2044,7 +2044,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 ```
 
-## golang.org/x/net v0.61.0
+## golang.org/x/net v0.64.0
 
 ```
 Copyright 2009 The Go Authors.
@@ -2100,7 +2100,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 ```
 
-## golang.org/x/sync v0.24.0
+## golang.org/x/sync v0.25.0
 
 ```
 Copyright 2009 The Go Authors.
@@ -2156,7 +2156,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 ```
 
-## golang.org/x/sys v0.49.0
+## golang.org/x/sys v0.50.0
 
 ```
 Copyright 2009 The Go Authors.
@@ -2212,7 +2212,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 ```
 
-## golang.org/x/term v0.47.0
+## golang.org/x/term v0.48.0
 
 ```
 Copyright 2009 The Go Authors.
@@ -2268,7 +2268,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 ```
 
-## golang.org/x/text v0.43.0
+## golang.org/x/text v0.44.0
 
 ```
 Copyright 2009 The Go Authors.
@@ -2426,7 +2426,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-## gvisor.dev/gvisor v0.0.0-20260915211658-a6f909f08a72
+## gvisor.dev/gvisor v0.0.0-20261117040555-0303b2605d5e
 
 ```
 
@@ -2684,7 +2684,7 @@ Some files carry the "BSD" license, noted at the top of each file:
    ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
    POSSIBILITY OF SUCH DAMAGE.```
 
-## tailscale.com v1.104.2
+## tailscale.com v1.106.8
 
 ```
 BSD 3-Clause License

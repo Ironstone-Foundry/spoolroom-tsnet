@@ -40,6 +40,28 @@ This file is in two parts:
 - The helper reported `client version 1.104.2-te26db7a57` (stamped).
 - `govulncheck` v1.9.0: no vulnerabilities in called code. One module-level advisory, GO-2026-5932 (`x/crypto/openpgp`), concerns a package that is not imported.
 
+**Re-run 2026-12-25, helper 0.1.1** (same harness; darwin-arm64 only)
+
+- Go 1.27.5 (go.dev tarball, sha256 verified). tailscale.com v1.106.8, x/net 0.64.0. The omit tags in `build.sh` are unchanged, and each of the 26 still gates files in v1.106.8.
+- Reproducibility: all 12 hashes matched, with the second build using an empty cache.
+- Cold start to `needs_login`: 0.93, 0.98 and 1.00 s. Warm start: 0.98 s. The Mac was busy with other work.
+- Idle RSS while in `needs_login`: 23.9 to 25.2 MB.
+- Sockets: no TCP listener. The only peers were three addresses in `2606:b740:49::/48`, two of which the harness resolved to Tailscale's control plane and sign-in host.
+- `--paused` restart: first state `paused`, no connection to anyone, no listener, RSS 12.2 MB.
+- Lifecycle: `pause` → `paused`; `resume` → `needs_login` (same link); `login` → a new link; `logout` → `signed_out ok:true`, exit 0, state dir removed.
+- The helper reported `client version 1.106.8-t0b1472be1` (stamped).
+- `govulncheck` v1.9.0: no vulnerabilities, in called code or at module level.
+- **Not repeated at this version:** the device runs in Part 3. Nothing in this re-run signs in, so serving, streaming, the certificate and the absence of a listener once Running are unproven on v1.106.8 until a device run.
+
+| Target | Binary | `.gz` (what the watcher downloads) |
+|---|---|---|
+| darwin-arm64 | 19.57 MB | 7.59 MB |
+| darwin-x64 | 20.99 MB | 8.16 MB |
+| linux-x64 | 21.16 MB | 8.28 MB |
+| linux-arm64 | 19.60 MB | 7.52 MB |
+| linux-arm (ARMv7) | 19.92 MB | 7.87 MB |
+| win32-x64 | 21.37 MB | 8.32 MB |
+
 **Binary sizes** (2026-10-21 build, stripped, with the omit tags in `build.sh`)
 
 | Target | Binary | `.gz` (what the watcher downloads) |
