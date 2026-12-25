@@ -166,7 +166,7 @@ go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
 
 **Targets:** `darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `linux-arm` (ARMv7) and `win32-x64`. They are named as Node reports `process.platform-process.arch`.
 
-**Flags:** every build is `CGO_ENABLED=0 go build -trimpath -buildvcs=false` with `-ldflags "-s -w -buildid="`. Tailscale's version is stamped too (`1.104.2-t<commit>`), so Tailscale's coordination server sees a real client version. Anyone can rebuild a release and compare the hashes.
+**Flags:** every build is `CGO_ENABLED=0 go build -trimpath -buildvcs=false` with `-ldflags "-s -w -buildid="`. Tailscale's version is stamped too (`<version>-t<commit>`), so Tailscale's coordination server sees a real client version. Anyone can rebuild a release and compare the hashes.
 
 **Download:** the watcher fetches the `.gz` asset and checks the size and sha256 of the decompressed binary against the pins in its own release before running it.
 
